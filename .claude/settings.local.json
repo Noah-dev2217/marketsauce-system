@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(buyers-blueprint)",
+      "WebSearch",
+      "Skill(creative-brief)",
+      "Skill(content-engine)"
+    ]
+  }
+}
